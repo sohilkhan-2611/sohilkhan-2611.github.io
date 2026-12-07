@@ -56,7 +56,9 @@ h3{font:600 17px/1.35 "DM Sans",sans-serif;margin:0}
 .dir p{margin:8px 0 6px}
 .more{font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
 .sub{font:600 16px "DM Sans",sans-serif;margin:-8px 0 24px}
-.ent{display:grid;grid-template-columns:110px minmax(0,1fr);gap:4px 24px;margin-bottom:36px}
+.ent{display:grid;grid-template-columns:110px minmax(0,1fr) 96px;gap:4px 24px;margin-bottom:36px}
+.logo{justify-self:end;width:auto;max-width:96px;max-height:52px;object-fit:contain}
+.ph-logo{font-size:12px;color:var(--mut);border:1px dashed var(--rule);border-radius:8px;padding:10px 8px;text-align:center;line-height:1.2}
 .ent .when{font-size:14px;color:var(--mut);padding-top:2px}
 .ent h3{font-weight:500}
 .ent .meta{margin:8px 0 0;font-size:15px;color:var(--mut);line-height:1.6}
@@ -87,7 +89,7 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
   .menu a{border-left:0;border-bottom:2px solid transparent;margin:0 0 -1px;padding:10px 12px}
   .menu a.on{border-bottom-color:var(--acc)}
 }
-@media(max-width:560px){.ent{grid-template-columns:minmax(0,1fr)}.lead{font-size:17px}}
+@media(max-width:560px){.ent{grid-template-columns:minmax(0,1fr) auto}.ent .when{grid-column:1}.ent>div:nth-child(2){grid-column:1/-1}.logo{grid-row:1;grid-column:2;max-height:36px;max-width:72px}.lead{font-size:17px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
 </head>
@@ -164,18 +166,29 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
         <li>Built the company website with Astro, deployed on Cloudflare.</li>
       </ul>
     </div>
+    <img class="logo" src="https://media.licdn.com/dms/image/v2/D4E0BAQGJzDtbjDG4Qg/company-logo_200_200/B4EaAkZsz5KUAE-/0/1787317112326/arbinomos_logo?e=2147483647&amp;v=beta&amp;t=UvK38-gcmtiiImFnYwBk3kLm9flUsYjUGc3xx_6LHbU" alt="Arbinomos logo" loading="lazy" referrerpolicy="no-referrer">
   </div>
   <div class="ent">
     <div class="when"><span class="ph">2021 – 2025</span></div>
     <div>
-      <h3>Data and Software Engineer · <span class="ph">Company name</span></h3>
-      <p class="meta"><span class="ph">City, Country</span><br>Clients included Bank of Montreal and Paramount Pictures</p>
+      <h3>Data and Software Engineer · LTIMindtree</h3>
+      <p class="meta"><span class="ph">City, India</span><br>Clients included Bank of Montreal and Paramount Pictures</p>
       <ul>
         <li>Built Text-to-SQL parsers and RAG chatbots for enterprise clients.</li>
         <li>Delivered cross-cloud ETL migrations and data pipelines.</li>
         <li>Built SQL and Power BI reporting at enterprise scale.</li>
       </ul>
     </div>
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/9/9f/LTIMindtree_Logo.svg" alt="LTIMindtree logo" loading="lazy" referrerpolicy="no-referrer">
+  </div>
+  <div class="ent">
+    <div class="when"><span class="ph">Month Year – Month Year</span></div>
+    <div>
+      <h3><span class="ph">Role</span> · Apex Tigre</h3>
+      <p class="meta"><span class="ph">City, Country</span></p>
+      <ul><li><span class="ph">What you did and the result.</span></li></ul>
+    </div>
+    <div class="logo ph-logo">Apex Tigre</div>
   </div>
 </section>
 
@@ -187,13 +200,23 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
       <h3>MSc Artificial Intelligence &amp; Machine Learning</h3>
       <p class="meta">Darmstadt, Germany<br><a href="https://www.tu-darmstadt.de">TU Darmstadt</a></p>
     </div>
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/commons/2/24/TU_Darmstadt_Logo.svg" alt="TU Darmstadt logo" loading="lazy" referrerpolicy="no-referrer">
   </div>
   <div class="ent">
     <div class="when">2018 – 2021</div>
     <div>
-      <h3><span class="ph">Bachelor's degree name</span></h3>
-      <p class="meta"><span class="ph">City, Country</span><br><span class="ph">University name</span></p>
+      <h3>Bachelor of Engineering (BE), Information Technology</h3>
+      <p class="meta">Mumbai, India<br><a href="https://mu.ac.in">University of Mumbai</a></p>
     </div>
+    <img class="logo" src="https://upload.wikimedia.org/wikipedia/en/7/7a/University_of_Mumbai_coat_of_arms.svg" alt="University of Mumbai logo" loading="lazy" referrerpolicy="no-referrer">
+  </div>
+  <div class="ent">
+    <div class="when"><span class="ph">2015 – 2018</span></div>
+    <div>
+      <h3>Diploma, Information Technology</h3>
+      <p class="meta">Maharashtra, India<br><a href="https://msbte.ac.in">Maharashtra State Board of Technical Education (MSBTE)</a></p>
+    </div>
+    <img class="logo" src="https://msbte.ac.in/assets/Images1/mainlogo.png" alt="MSBTE logo" loading="lazy" referrerpolicy="no-referrer">
   </div>
 </section>
 
@@ -205,6 +228,7 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
       <h3>EXIST Business Start-up Grant (EXIST-Gründerstipendium)</h3>
       <p class="meta">German federal start-up programme for founders from universities</p>
     </div>
+    <img class="logo" src="https://exist.de/wp-content/uploads/2026/04/exist_logo_darkblue_rgb_claim.svg" alt="EXIST logo" loading="lazy" referrerpolicy="no-referrer">
   </div>
 </section>
 
