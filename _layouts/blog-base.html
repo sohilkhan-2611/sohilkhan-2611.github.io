@@ -5,14 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% if page.title %}{{ page.title }} · {% endif %}Sohil Khan</title>
 <meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/et-book.css">
 <style>
 :root{color-scheme:only light;--bg:#fffff8;--ink:#111;--mut:#555;--red:#a00000;--rule:#cfcfc6}
 *{box-sizing:border-box;min-width:0}
 html{font-size:15px}
-body{margin:0;background:var(--bg);color:var(--ink);font:1.4rem/1.55 "EB Garamond",Palatino,"Palatino Linotype",Georgia,serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.4rem/1.55 et-book,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;overflow-x:clip}
 a{color:var(--red);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
@@ -36,6 +34,11 @@ article pre{overflow-x:auto;background:#f2f2ea;padding:14px 16px;font-size:1rem;
 article img{max-width:100%;height:auto}
 .sample{font-size:1.05rem;color:var(--mut);border:1px dashed var(--rule);padding:6px 12px;display:inline-block;margin-bottom:8px}
 .back{display:inline-block;margin-top:40px;font-size:1.15rem}
+.foot{border-top:1px solid var(--rule);margin:56px max(4vw,16px) 0;padding:20px 0 40px;font-size:1.1rem;color:var(--mut);max-width:1100px}
+.foot .icons{display:flex;gap:18px;flex-wrap:wrap;margin-top:6px}
+.foot .icons a{display:inline-flex;align-items:center;gap:6px}
+.foot svg{width:15px;height:15px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--ink)}
+.foot .credit{display:block;margin-top:6px;font-size:1rem;font-style:italic}
 @media(max-width:600px){html{font-size:14px}.list h2{font-size:1.7rem}article h1{font-size:2.1rem}}
 </style>
 </head>
@@ -47,5 +50,10 @@ article img{max-width:100%;height:auto}
 <main class="wrap">
 {{ content }}
 </main>
+<footer class="foot">
+  <span>© {{ site.time | date: "%Y" }} Sohil Khan</span>
+  <div class="icons"><a href="https://github.com/sohilkhan-2611"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a><a href="https://www.linkedin.com/in/sohilkhan17/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 0c0-1 1-2 2.5-2S17 10 17 11.5V16"/></svg>LinkedIn</a></div>
+  <span class="credit">Blog style inspired by <a href="https://edwardtufte.github.io/tufte-css/">Tufte CSS</a></span>
+</footer>
 </body>
 </html>

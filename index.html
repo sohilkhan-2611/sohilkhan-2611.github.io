@@ -5,77 +5,77 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Sohil Khan</title>
 <meta name="claude:search" content="A single-page personal portfolio for an AI engineer and machine learning student. A sticky left sidebar holds a photo, the name in a serif face, a section menu and icon links; the main column has an intro, focus areas, experience and education timelines, projects with tech tags, skills and a get-in-touch footer. Quiet academic homepage style, like a researcher's CV site.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:opsz,wght@6..72,400;6..72,500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/et-book.css">
 <style>
 /* VOICE calm, precise academic homepage
    IDEA a printed CV: dated margin column, entries set like a reference list
    PICTURE the portrait in the sidebar; no decoration elsewhere
-   COLOUR white, ink #1c2230, one deep blue #23468f for links, hairline grey; night #0f121a
-   TYPE Newsreader 400 display + DM Sans text
+   COLOUR Tufte cream #fffff8, ink #111, dark red #a00000 accents, hairline rules; no dark mode
+   TYPE ET Book throughout, as in Tufte CSS
    LAYOUT laptop: sticky 280px sidebar left, 760px reading column right; phone: sidebar becomes a header, menu scrolls sideways */
-:root{color-scheme:only light;--bg:#ffffff;--ink:#1c2230;--mut:#5b6272;--rule:#e4e6ec;--acc:#23468f;--soft:#f4f6fa}
+:root{color-scheme:only light;--bg:#fffff8;--ink:#111111;--mut:#555550;--rule:#d9d7cc;--acc:#a00000;--soft:#f3f2e8}
 :root[data-theme]{color-scheme:only light}
 *{box-sizing:border-box;min-width:0}
 html{scroll-behavior:smooth;scroll-padding-top:24px}
-body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.7 "DM Sans",system-ui,sans-serif;overflow-x:clip}
+body{margin:0;background:var(--bg);color:var(--ink);font:19px/1.6 et-book,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;overflow-x:clip}
 a{color:var(--acc);text-decoration:none}
 a:hover{text-decoration:underline;text-underline-offset:3px}
 a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2px}
 .ph{text-decoration:underline dotted var(--acc);text-decoration-thickness:2px;text-underline-offset:4px}
-.draft{background:var(--soft);font-size:14px;padding:8px max(5vw,16px);color:var(--mut)}
+.draft{background:var(--soft);font-size:16px;padding:8px max(5vw,16px);color:var(--mut)}
 .page{display:grid;grid-template-columns:clamp(200px,24vw,280px) minmax(0,760px);gap:clamp(32px,5vw,72px);max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
 aside{position:sticky;top:0;align-self:start;height:100vh;height:100svh;overflow-y:auto;scrollbar-width:none;padding:36px 4px 24px 0}
 main{padding-top:40px}
-.photo{width:min(140px,100%);aspect-ratio:5/6;border-radius:14px;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc));display:grid;place-items:center;color:#fff;font:400 56px/1 Newsreader,Georgia,serif;position:relative}
+.photo{width:min(124px,100%);aspect-ratio:5/6;border-radius:3px;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc));display:grid;place-items:center;color:#fff;font:400 56px/1 Newsreader,Georgia,serif;position:relative}
 .photo{display:block;height:auto;object-fit:cover;background:var(--soft)}
-.name{font:400 40px/1.02 Newsreader,Georgia,serif;letter-spacing:-.02em;margin:20px 0 0}
+.name{font:400 42px/1.02 et-book,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;letter-spacing:-.02em;margin:20px 0 0}
 .name b{color:var(--acc);font-weight:400}
-.role{margin:14px 0 0;font-size:15px}
-.aff{margin:6px 0 0;font-size:14px;color:var(--mut)}
+.role{margin:14px 0 0;font-size:17px}
+.aff{margin:6px 0 0;font-size:16px;color:var(--mut)}
 .menu{list-style:none;margin:24px 0 0;padding:0;border-left:1px solid var(--rule)}
-.menu a{display:block;padding:4px 18px;color:var(--mut);font-size:15px;border-left:2px solid transparent;margin-left:-1px}
+.menu a{display:block;padding:2px 18px;color:var(--mut);font-size:17px;border-left:2px solid transparent;margin-left:-1px}
 .menu a:hover{color:var(--ink);text-decoration:none}
-.menu a.on{color:var(--acc);font-weight:600;border-left-color:var(--acc)}
-.icons{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:20px;font-size:14px}
+.menu a.on{color:var(--acc);font-style:italic;border-left-color:var(--acc)}
+.icons{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:20px;font-size:16px}
 .icons a{display:inline-flex;align-items:center;gap:6px;min-height:32px}
 .icons svg{width:16px;height:16px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;color:var(--ink)}
 main{padding-bottom:24px}
-h1,h2{font-family:Newsreader,Georgia,serif;font-weight:400;letter-spacing:-.02em;line-height:1.05;margin:0}
+h1,h2{font-family:et-book,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;font-weight:400;letter-spacing:-.01em;line-height:1.05;margin:0}
 h1{font-size:clamp(40px,5vw,52px);margin-bottom:28px}
 section{padding-top:64px}
 section:first-child{padding-top:0}
 .hd{display:flex;align-items:baseline;gap:16px;flex-wrap:wrap;margin-bottom:28px}
-h2{font-size:clamp(32px,3.6vw,38px)}
-.hd span{font-size:14px;color:var(--mut)}
-.lead{font-size:18px}
+h2{font-size:clamp(32px,3.6vw,40px);font-style:italic}
+.hd span{font-size:16px;color:var(--mut)}
+.lead{font-size:21px}
 #about p{margin:0 0 16px}
-h3{font:600 17px/1.35 "DM Sans",sans-serif;margin:0}
+h3{font:italic 400 21px/1.3 et-book,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;margin:0}
 .dir{margin-bottom:28px}
 .dir p{margin:8px 0 6px}
-.more{font-size:14px;display:flex;gap:16px;flex-wrap:wrap}
-.sub{font:600 16px "DM Sans",sans-serif;margin:-8px 0 24px}
+.more{font-size:16px;display:flex;gap:16px;flex-wrap:wrap}
+.sub{font:400 18px et-book,Palatino,"Palatino Linotype","Book Antiqua",Georgia,serif;letter-spacing:.08em;text-transform:uppercase;margin:-8px 0 24px}
 .ent{display:grid;grid-template-columns:110px minmax(0,1fr) 124px;gap:4px 24px;margin-bottom:36px}
 .logo{justify-self:end;width:auto;max-width:124px;max-height:52px;object-fit:contain}
 .ph-logo{font-size:12px;color:var(--mut);border:1px dashed var(--rule);border-radius:8px;padding:10px 8px;text-align:center;line-height:1.2}
-.ent .when{font-size:14px;color:var(--mut);padding-top:2px}
-.ent h3{font-weight:500}
-.ent .meta{margin:8px 0 0;font-size:15px;color:var(--mut);line-height:1.6}
+.ent .when{font-size:16px;color:var(--mut);padding-top:2px}
+.ent h3{font-weight:400}
+.ent .meta{margin:6px 0 0;font-size:17px;color:var(--mut);line-height:1.6}
 .ent ul,.prj ul{margin:12px 0 0;padding-left:20px}
 .ent li,.prj li{margin-bottom:6px}
 .ent li::marker,.prj li::marker{color:var(--mut)}
 .prj{margin-bottom:36px}
-.yr{font-size:14px;color:var(--mut);margin:0 0 4px}
+.yr{font-size:16px;color:var(--mut);margin:0 0 4px}
 .prj h3 a{color:var(--acc)}
 .prj p{margin:8px 0 0}
-.tags{font-size:14px;color:var(--mut);margin:12px 0 0}
+.tags{font-size:16px;font-style:italic;color:var(--mut);margin:12px 0 0}
 .sk{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:20px 32px}
 .sk p{margin:4px 0 0;color:var(--mut)}
 #contact{border-top:1px solid var(--rule);margin-top:40px;padding-top:48px}
 #contact p{margin:0}
 #contact .icons{margin-top:18px}
-footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:12px;font-size:14px;color:var(--mut)}
+footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;display:flex;justify-content:space-between;align-items:flex-start;flex-wrap:wrap;gap:12px 24px;font-size:16px;color:var(--mut)}
+footer .icons{margin-top:8px}
+.credit{display:block;margin-top:6px;font-size:14px;font-style:italic}
 @media(max-width:640px){
   .page{grid-template-columns:minmax(0,1fr);gap:40px;padding-top:32px}
   main{padding-top:0}
@@ -284,7 +284,14 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
   </div>
 </section>
 
-<footer><span>© 2026 Sohil Khan</span><a href="#about" id="top">Back to top ↑</a></footer>
+<footer>
+  <div>
+    <span>© 2026 Sohil Khan</span>
+    <div class="icons"><a href="https://github.com/sohilkhan-2611"><svg viewBox="0 0 24 24"><path d="M9 19c-4 1.5-4-2-6-2.5m12 5v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg>GitHub</a><a href="https://www.linkedin.com/in/sohilkhan17/"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 11v5M8 8v.01M12 16v-5m0 0c0-1 1-2 2.5-2S17 10 17 11.5V16"/></svg>LinkedIn</a></div>
+    <span class="credit">Style inspired by <a href="https://edwardtufte.github.io/tufte-css/">Tufte CSS</a></span>
+  </div>
+  <a href="#about" id="top">Back to top ↑</a>
+</footer>
 </main>
 </div>
 
