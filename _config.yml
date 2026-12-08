@@ -1,0 +1,9 @@
+title: Sohil Khan
+description: Articles and notes by Sohil Khan
+url: https://sohilkhan-2611.github.io
+permalink: /blog/:year/:month/:title/
+markdown: kramdown
+exclude: [README.md]
+defaults:
+  - scope: {path: "", type: posts}
+    values: {layout: post}

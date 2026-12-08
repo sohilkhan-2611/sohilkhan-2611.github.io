@@ -1,0 +1,13 @@
+---
+layout: blog-base
+---
+<h1>Articles</h1>
+<ul class="list">
+{% for post in site.posts %}
+  <li>
+    <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+    <p class="date">{{ post.date | date: "%B %-d, %Y" }}</p>
+    <p>{{ post.description | default: post.excerpt | strip_html | strip_newlines }}</p>
+  </li>
+{% endfor %}
+</ul>

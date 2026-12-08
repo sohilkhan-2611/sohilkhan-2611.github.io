@@ -1,0 +1,10 @@
+---
+layout: blog-base
+---
+<article>
+  <h1>{{ page.title }}</h1>
+  <p class="date">{{ page.date | date: "%B %-d, %Y" }}</p>
+  {% if page.sample %}<p class="sample">Sample article: replace this with your own post.</p>{% endif %}
+  {{ content }}
+  <a class="back" href="/blog/">&larr; All articles</a>
+</article>

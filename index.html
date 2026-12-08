@@ -28,14 +28,14 @@ a:focus-visible{outline:2px solid var(--acc);outline-offset:3px;border-radius:2p
 .page{display:grid;grid-template-columns:clamp(200px,24vw,280px) minmax(0,760px);gap:clamp(32px,5vw,72px);max-width:1180px;margin:0 auto;padding:0 max(4vw,16px)}
 aside{position:sticky;top:0;align-self:start;height:100vh;height:100svh;overflow-y:auto;scrollbar-width:none;padding:36px 4px 24px 0}
 main{padding-top:40px}
-.photo{width:min(156px,100%);aspect-ratio:5/6;border-radius:14px;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc));display:grid;place-items:center;color:#fff;font:400 56px/1 Newsreader,Georgia,serif;position:relative}
+.photo{width:min(140px,100%);aspect-ratio:5/6;border-radius:14px;background:linear-gradient(160deg,color-mix(in srgb,var(--acc) 70%,#fff),var(--acc));display:grid;place-items:center;color:#fff;font:400 56px/1 Newsreader,Georgia,serif;position:relative}
 .photo{display:block;height:auto;object-fit:cover;background:var(--soft)}
 .name{font:400 40px/1.02 Newsreader,Georgia,serif;letter-spacing:-.02em;margin:20px 0 0}
 .name b{color:var(--acc);font-weight:400}
 .role{margin:14px 0 0;font-size:15px}
 .aff{margin:6px 0 0;font-size:14px;color:var(--mut)}
 .menu{list-style:none;margin:24px 0 0;padding:0;border-left:1px solid var(--rule)}
-.menu a{display:block;padding:5px 18px;color:var(--mut);font-size:15px;border-left:2px solid transparent;margin-left:-1px}
+.menu a{display:block;padding:4px 18px;color:var(--mut);font-size:15px;border-left:2px solid transparent;margin-left:-1px}
 .menu a:hover{color:var(--ink);text-decoration:none}
 .menu a.on{color:var(--acc);font-weight:600;border-left-color:var(--acc)}
 .icons{display:flex;flex-wrap:wrap;gap:2px 18px;margin-top:20px;font-size:14px}
@@ -111,6 +111,7 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
     <li><a href="#projects">Projects</a></li>
     <li><a href="#skills">Skills</a></li>
     <li><a href="#contact">Contact</a></li>
+    <li><a href="/blog/">Blog</a></li>
   </ul>
   <div class="icons">
     <a href="mailto:sohilkhan.de@outlook.com"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a>
@@ -289,7 +290,7 @@ footer{border-top:1px solid var(--rule);margin-top:48px;padding:24px 0 40px;disp
 
 <script>
 {
-  const links = [...document.querySelectorAll('.menu a')];
+  const links = [...document.querySelectorAll('.menu a[href^="#"]')];
   const secs = links.map(a => document.querySelector(a.getAttribute('href')));
   const spy = () => {
     let i = 0;

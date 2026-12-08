@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {% endif %}Sohil Khan</title>
+<meta name="description" content="{{ page.excerpt | default: site.description | strip_html | strip_newlines | truncate: 160 }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=EB+Garamond:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:only light;--bg:#fffff8;--ink:#111;--mut:#555;--red:#a00000;--rule:#cfcfc6}
+*{box-sizing:border-box;min-width:0}
+html{font-size:15px}
+body{margin:0;background:var(--bg);color:var(--ink);font:1.4rem/1.55 "EB Garamond",Palatino,"Palatino Linotype",Georgia,serif;overflow-x:clip}
+a{color:var(--red);text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:3px}
+a:focus-visible{outline:2px solid var(--red);outline-offset:3px}
+.top{display:flex;gap:28px;flex-wrap:wrap;padding:14px max(4vw,16px) 0;letter-spacing:.12em;text-transform:uppercase;font-size:1.15rem}
+.top b{font-weight:400;color:var(--red)}
+.wrap{max-width:1100px;padding:0 max(4vw,16px) 64px}
+h1{font-weight:400;font-size:1.9rem;letter-spacing:.1em;text-transform:uppercase;margin:16px 0 40px}
+.list{list-style:none;margin:0;padding:0 0 0 clamp(0px,9vw,130px)}
+.list li{border-top:1px solid var(--rule);padding:22px 0 26px}
+.list h2{font-weight:400;font-style:italic;font-size:2rem;line-height:1.2;margin:0}
+.date{font-size:1.1rem;margin:4px 0 6px;color:var(--ink)}
+.list p{margin:0;max-width:62ch}
+article{max-width:780px;padding-left:clamp(0px,9vw,130px)}
+article h1{font-style:italic;text-transform:none;letter-spacing:0;font-size:2.6rem;line-height:1.15;margin:28px 0 6px}
+article .date{margin-bottom:28px;color:var(--mut)}
+article h2{font-weight:400;font-style:italic;font-size:1.8rem;margin:2em 0 .4em}
+article p,article li{max-width:62ch}
+article blockquote{margin:1.4em 0;padding-left:1.2em;border-left:2px solid var(--rule);color:var(--mut)}
+article code{font-size:.85em;background:#f2f2ea;padding:1px 5px;border-radius:3px}
+article pre{overflow-x:auto;background:#f2f2ea;padding:14px 16px;font-size:1rem;line-height:1.5}
+article img{max-width:100%;height:auto}
+.sample{font-size:1.05rem;color:var(--mut);border:1px dashed var(--rule);padding:6px 12px;display:inline-block;margin-bottom:8px}
+.back{display:inline-block;margin-top:40px;font-size:1.15rem}
+@media(max-width:600px){html{font-size:14px}.list h2{font-size:1.7rem}article h1{font-size:2.1rem}}
+</style>
+</head>
+<body>
+<nav class="top" aria-label="Site">
+  <a href="/blog/">{% if page.layout == 'blog' %}<b>&lt; Blog &gt;</b>{% else %}Blog{% endif %}</a>
+  <a href="/">About</a>
+</nav>
+<main class="wrap">
+{{ content }}
+</main>
+</body>
+</html>
